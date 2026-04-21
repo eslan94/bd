@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "69dc479527fef94146ae6ef7"
+  },
+  "id_turista": 1,
+  "nombre": "Esteban Pérez",
+  "email": "esteban@email.com",
+  "nacionalidad": "Ecuatoriana"
+},
+{
+  "_id": {
+    "$oid": "69dc479527fef94146ae6ef8"
+  },
+  "id_turista": 2,
+  "nombre": "Maria Lopez",
+  "email": "maria@email.com",
+  "nacionalidad": "Colombiana"
+},
+{
+  "_id": {
+    "$oid": "69dc479527fef94146ae6ef9"
+  },
+  "id_turista": 3,
+  "nombre": "John Doe",
+  "email": "john@email.com",
+  "nacionalidad": "Estadounidense"
+}]

@@ -1,0 +1,33 @@
+[{
+  "_id": {
+    "$oid": "69dc47b227fef94146ae6efc"
+  },
+  "id_experiencia": 1,
+  "nombre": "Caminata Pululahua",
+  "costo": 25,
+  "opiniones": [
+    {
+      "u": "Maria",
+      "com": "Top",
+      "estrellas": 5
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69dc47b227fef94146ae6efd"
+  },
+  "id_experiencia": 2,
+  "nombre": "Taller Chocolate",
+  "costo": 40,
+  "opiniones": []
+},
+{
+  "_id": {
+    "$oid": "69dc47b227fef94146ae6efe"
+  },
+  "id_experiencia": 3,
+  "nombre": "Rafting Napo",
+  "costo": 55,
+  "opiniones": []
+}]

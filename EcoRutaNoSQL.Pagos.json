@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "69dc52a527fef94146ae6f0a"
+  },
+  "id_pago": 501,
+  "id_reserva": 101,
+  "monto": 50,
+  "metodo": "Tarjeta",
+  "fecha": "2026-04-12"
+},
+{
+  "_id": {
+    "$oid": "69dc52a527fef94146ae6f0b"
+  },
+  "id_pago": 502,
+  "id_reserva": 102,
+  "monto": 40,
+  "metodo": "Efectivo",
+  "fecha": "2026-04-12"
+},
+{
+  "_id": {
+    "$oid": "69dc52a527fef94146ae6f0c"
+  },
+  "id_pago": 503,
+  "id_reserva": 103,
+  "monto": 165,
+  "metodo": "Transferencia",
+  "fecha": "2026-04-12"
+}]

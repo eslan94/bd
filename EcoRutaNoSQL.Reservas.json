@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "69dc47e127fef94146ae6f05"
+  },
+  "id_reserva": 101,
+  "id_turista": 1,
+  "id_experiencia": 1,
+  "estado": "Confirmada",
+  "participantes": 2
+},
+{
+  "_id": {
+    "$oid": "69dc47e127fef94146ae6f06"
+  },
+  "id_reserva": 102,
+  "id_turista": 2,
+  "id_experiencia": 2,
+  "estado": "Pendiente",
+  "participantes": 1
+},
+{
+  "_id": {
+    "$oid": "69dc47e127fef94146ae6f07"
+  },
+  "id_reserva": 103,
+  "id_turista": 3,
+  "id_experiencia": 3,
+  "estado": "Confirmada",
+  "participantes": 3
+}]

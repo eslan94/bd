@@ -1,0 +1,48 @@
+TALLER: ECO RUTA EXPERIENCIAS - CONSULTAS MONGODB
+ESTUDIANTE: Esteban Calvopiña
+
+1. CONSULTAS SIMPLES (USANDO OPERADORES)
+
+1.1. Buscar experiencias con un costo superior a $30 (Operador $gt):
+Filtro: { "costo": { "$gt": 30 } }
+
+1.2. Buscar turistas de nacionalidad Ecuatoriana o Colombiana (Operador $in):
+Filtro: { "nacionalidad": { "$in": ["Ecuatoriana", "Colombiana"] } }
+
+1.3. Buscar reservas con más de un participante que estén Confirmadas (Operador $and):
+Filtro: { "$and": [ { "participantes": { "$gt": 1 } }, { "estado": "Confirmada" } ] }
+
+1.4. Buscar experiencias que incluyan la palabra "Caminata" (Operador $regex):
+Filtro: { "nombre": { "$regex": "Caminata", "$options": "i" } }
+
+1.5. Buscar pagos realizados con el método "Tarjeta" (Operador de igualdad simple):
+Filtro: { "metodo": "Tarjeta" }
+
+2. CONSULTAS CON LOOKUP (UNIONES MULTITABLA)
+
+2.1. Unir la colección 'Reservas' con 'Turistas' para obtener datos del cliente:
+Stage ($lookup):
+{
+  from: 'Turistas',
+  localField: 'id_turista',
+  foreignField: 'id_turista',
+  as: 'datos_turista'
+}
+
+2.2. Unir la colección 'Reservas' con 'Experiencias' para ver detalles de la actividad:
+Stage ($lookup):
+{
+  from: 'Experiencias',
+  localField: 'id_experiencia',
+  foreignField: 'id_experiencia',
+  as: 'info_actividad'
+}
+
+2.3. Unir la colección 'Pagos' con 'Reservas' para verificar la transacción:
+Stage ($lookup):
+{
+  from: 'Reservas',
+  localField: 'id_reserva',
+  foreignField: 'id_reserva',
+  as: 'detalle_reserva'
+}
